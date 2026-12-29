@@ -1,33 +1,37 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-  <img src="banner-light.svg" alt="Susmita Sen. Flutter developer, now building AI agents." width="100%">
-</picture>
+<p align="center">
+  <img src="art/hero.svg" width="100%" alt="Hey, I'm Susmita Sen. I ship Flutter apps, I'm building AI agents, and I teach in Hinglish.">
+</p>
 
-I build mobile apps with Flutter for a living, mostly for education, finance and booking.
+<p align="center">
+  <a href="https://www.linkedin.com/in/susmita-sen-0460301b3/"><img src="art/btn-linkedin.svg" height="38" alt="LinkedIn"></a>&nbsp;
+  <a href="https://www.instagram.com/susmita_tinydidi"><img src="art/btn-instagram.svg" height="38" alt="Tiny Didi on Instagram"></a>&nbsp;
+  <a href="https://www.instagram.com/ribhu_susmita"><img src="art/btn-instagram2.svg" height="38" alt="Ribhu Susmita on Instagram"></a>&nbsp;
+  <a href="https://susmitasen681.github.io"><img src="art/btn-site.svg" height="38" alt="Portfolio"></a>&nbsp;
+  <a href="mailto:sensusmita681@gmail.com"><img src="art/btn-email.svg" height="38" alt="Email me"></a>
+</p>
 
-These days I'm learning to build AI agents in Python, one small working piece at a time.
+I build mobile apps with Flutter for a living, mostly for education, finance and booking. These days I'm also learning to build AI agents in Python. The first one is **Saathi**: you tell it what you'll finish today, and it follows up if you don't. I'll share the code here once it's usable.
 
-### What I'm working on
+## What I'm up to
 
-- **Saathi**, my first agent project. The idea: you tell it what you'll finish today, it checks whether you did, and it follows up if you didn't. I'll put the code here once it's usable.
-- **[ZeroToPlaced](https://zerotoplaced.com)**, a placement prep site I run with [Ribhu](https://github.com/ribhu0908).
-- **Teaching.** I explain AI and system design in Hinglish on [@susmita_tinydidi](https://www.instagram.com/susmita_tinydidi), and talk tech careers on [@ribhu_susmita](https://www.instagram.com/ribhu_susmita).
+<p align="center">
+  <a href="https://zerotoplaced.com"><img src="art/zerotoplaced.svg" width="410" alt="ZeroToPlaced, a placement prep site Ribhu and I run"></a>
+  <a href="https://www.instagram.com/susmita_tinydidi"><img src="art/tinydidi.svg" width="410" alt="Tiny Didi, big AI ideas in tiny Hinglish videos"></a>
+</p>
 
-### Things I've built
+## Apps I've made
 
-- **[Password Generator & Manager](https://github.com/SusmitaSen681/Password-Generator-Manager)**: makes random passwords and saves them on the phone. Flutter, SQLite.
-- **[The "No" button that runs away](https://github.com/SusmitaSen681/valentine_gift_susmita)**: a Valentine question you can only answer one way. Flutter.
-- **[NoteKeeper](https://github.com/SusmitaSen681/NoteKeeper)**: notes with star ratings, saved offline. Flutter, SQLite.
-- **[Weather App](https://github.com/SusmitaSen681/Weather-App)**: live weather for your location or any city. Java, OpenWeather API.
-- **[Portfolio](https://github.com/SusmitaSen681/Portfolio_Flutter)**: my website, written entirely in Flutter ([see it live](https://susmitasen681.github.io)). Flutter Web.
-- **[Tic-Tac-Toe, Love Version](https://github.com/SusmitaSen681/Tictactoe-Love-Version)**: the first app I ever made. Java, Android.
+<p align="center">
+  <a href="https://github.com/SusmitaSen681/valentine_gift_susmita"><img src="art/no-button.svg" width="410" alt="The runaway No button. Flutter."></a>
+  <a href="https://github.com/SusmitaSen681/Password-Generator-Manager"><img src="art/password.svg" width="410" alt="Password Manager. Makes a strong password and saves it offline. Flutter and SQLite."></a>
+  <a href="https://github.com/SusmitaSen681/NoteKeeper"><img src="art/notes.svg" width="410" alt="NoteKeeper. Notes you can star, saved on the phone. Flutter and SQLite."></a>
+  <a href="https://github.com/SusmitaSen681/Weather-App"><img src="art/weather.svg" width="410" alt="Weather App. Your city, or any city, live. Java and Android."></a>
+  <a href="https://github.com/SusmitaSen681/Portfolio_Flutter"><img src="art/portfolio.svg" width="410" alt="My portfolio. A whole website written in Flutter."></a>
+  <a href="https://github.com/SusmitaSen681/Tictactoe-Love-Version"><img src="art/tictactoe.svg" width="410" alt="Tic-Tac-Toe, Love Version. The first app I ever made. Java."></a>
+</p>
 
-### What I use
+## What I use
 
-**Mobile:** Flutter, Dart, Kotlin, Java, BLoC, GetX, Provider<br>
-**Backend and data:** Firebase, REST APIs, SQLite<br>
-**Learning now:** Python, LLM APIs, tool calling, agent memory
-
-### Say hi
-
-[LinkedIn](https://www.linkedin.com/in/susmita-sen-0460301b3/) · [Email](mailto:sensusmita681@gmail.com) · [Portfolio](https://susmitasen681.github.io)
+<p align="center">
+  <img src="art/stack.svg" width="100%" alt="Flutter, Dart, Kotlin, Java, Firebase, Android, SQLite, Figma, Git and Python">
+</p>
