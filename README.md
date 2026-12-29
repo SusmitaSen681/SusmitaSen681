@@ -1,75 +1,33 @@
-# 👋 Hey there, I'm Susmita Sen 👩‍💻  
-![](https://komarev.com/ghpvc/?username=SusmitaSen681&label=Profile%20Views&color=blueviolet&style=flat)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+  <img src="banner-light.svg" alt="Susmita Sen. Flutter developer, now building AI agents." width="100%">
+</picture>
 
-<p align="center">
-  <img src="ff.gif" width="300"/>
-</p>
+I build mobile apps with Flutter for a living, mostly for education, finance and booking.
 
----
+These days I'm learning to build AI agents in Python, one small working piece at a time.
 
-## 🚀 About Me  
-- 🌱 **Mobile App Developer (Flutter)**
-- 🎓 **Computer Engineer**
-- 💡 Passionate about clean UI, scalable apps & performance
-- 😄 Pronouns: **Tech Geek**
-- 📫 Reach me at: **sensusmita681@gmail.com**
+### What I'm working on
 
----
+- **Saathi**, my first agent project. The idea: you tell it what you'll finish today, it checks whether you did, and it follows up if you didn't. I'll put the code here once it's usable.
+- **[ZeroToPlaced](https://zerotoplaced.com)**, a placement prep site I run with [Ribhu](https://github.com/ribhu0908).
+- **Teaching.** I explain AI and system design in Hinglish on [@susmita_tinydidi](https://www.instagram.com/susmita_tinydidi), and talk tech careers on [@ribhu_susmita](https://www.instagram.com/ribhu_susmita).
 
-## 🛠️ Tech Stack  
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,android,git,github,python,java,html,css" />
-</p>
+### Things I've built
 
----
+- **[Password Generator & Manager](https://github.com/SusmitaSen681/Password-Generator-Manager)**: makes random passwords and saves them on the phone. Flutter, SQLite.
+- **[The "No" button that runs away](https://github.com/SusmitaSen681/valentine_gift_susmita)**: a Valentine question you can only answer one way. Flutter.
+- **[NoteKeeper](https://github.com/SusmitaSen681/NoteKeeper)**: notes with star ratings, saved offline. Flutter, SQLite.
+- **[Weather App](https://github.com/SusmitaSen681/Weather-App)**: live weather for your location or any city. Java, OpenWeather API.
+- **[Portfolio](https://github.com/SusmitaSen681/Portfolio_Flutter)**: my website, written entirely in Flutter ([see it live](https://susmitasen681.github.io)). Flutter Web.
+- **[Tic-Tac-Toe, Love Version](https://github.com/SusmitaSen681/Tictactoe-Love-Version)**: the first app I ever made. Java, Android.
 
-## 🔥 GitHub Streak Stats  
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=SusmitaSen681&theme=dracula&hide_border=true"/>
-</p>
+### What I use
 
----
+**Mobile:** Flutter, Dart, Kotlin, Java, BLoC, GetX, Provider<br>
+**Backend and data:** Firebase, REST APIs, SQLite<br>
+**Learning now:** Python, LLM APIs, tool calling, agent memory
 
-## 📊 GitHub Stats  
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SusmitaSen681&show_icons=true&theme=radical&hide_border=true&count_private=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SusmitaSen681&layout=compact&theme=radical&hide_border=true" height="165"/>
-</p>
+### Say hi
 
----
-
-## 🏆 GitHub Trophies  
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SusmitaSen681&theme=dracula&no-frame=true&row=1&column=7"/>
-</p>
-
----
-
-## 📈 Contribution Graph  
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SusmitaSen681&theme=dracula&hide_border=true"/>
-</p>
-
----
-
-## 🐍 Contribution Snake  
-<p align="center">
-  <img src="https://github.com/SusmitaSen681/SusmitaSen681/blob/output/github-contribution-grid-snake.svg"/>
-</p>
-
----
-
-## 🌐 Connect With Me  
-<p align="center">
-  <a href="mailto:sensusmita681@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/SusmitaSen681">
-    <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github"/>
-  </a>
-</p>
-
----
-
-⭐ *Consistency beats talent — keep shipping code every day!*  
-
+[LinkedIn](https://www.linkedin.com/in/susmita-sen-0460301b3/) · [Email](mailto:sensusmita681@gmail.com) · [Portfolio](https://susmitasen681.github.io)

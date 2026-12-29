@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Susmita Sen. Flutter developer, now building AI agents.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.s{animation:in .5s ease-out both}
+.b{animation-delay:.5s}.c{animation-delay:1.3s}.d{animation-delay:2.2s}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.s{animation:none}}
+</style>
+<defs><clipPath id="r"><rect width="1200" height="360" rx="18"/></clipPath></defs>
+<g clip-path="url(#r)">
+<rect width="1200" height="360" fill="#E6EFF8"/>
+<text x="64" y="150" font-size="76" font-weight="700" letter-spacing="-2" fill="#12233A">Susmita Sen</text>
+<text x="66" y="208" font-size="31" font-weight="600" fill="#0F62C4">Flutter developer,</text>
+<text x="66" y="248" font-size="31" font-weight="600" fill="#C8432A">now building AI agents</text>
+<rect x="752" y="36" width="352" height="420" rx="40" fill="#FFFFFF" stroke="#B4C6DA" stroke-width="3"/>
+<rect x="888" y="52" width="80" height="10" rx="5" fill="#B4C6DA"/>
+<text x="784" y="98" font-size="20" font-weight="700" fill="#12233A">Saathi</text>
+<g class="s b"><rect x="852" y="116" width="224" height="48" rx="18" fill="#0F62C4"/><text x="964" y="146" text-anchor="middle" font-size="18" fill="#FFFFFF">I'll push code today</text></g>
+<g class="s c"><rect x="780" y="180" width="236" height="40" rx="10" fill="#DDF3EC"/><text class="m" x="796" y="206" font-size="16" fill="#0B6B54">github.commits(today)</text></g>
+<g class="s d"><rect x="780" y="236" width="272" height="76" rx="18" fill="#E9EFF6"/><text x="800" y="268" font-size="18" fill="#12233A">No commits yet.</text><text x="800" y="293" font-size="18" fill="#12233A">20 minutes right now?</text></g>
+</g></svg>
