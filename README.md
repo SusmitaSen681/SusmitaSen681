@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="art/hero.svg" width="100%" alt="Hey, I'm Susmita Sen. I ship Flutter apps, I'm building AI agents, and I teach in Hinglish.">
+  <picture>
+    <source media="(max-width: 600px)" srcset="art/terminal-mobile.svg">
+    <img src="art/terminal.svg" width="100%" alt="Susmita Sen. Flutter developer, learning AI agents in Python and building Saathi, my first agent. I teach AI and system design in Hinglish and run ZeroToPlaced with Ribhu. 2 books, 3,500+ copies sold. 172K on @ribhu_susmita.">
+  </picture>
 </p>
 
 <p align="center">
