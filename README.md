@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="art/terminal-mobile.svg">
-    <img src="art/terminal.svg" width="100%" alt="Susmita Sen. Flutter developer, learning AI agents in Python and building Saathi, my first agent. I teach AI and system design in Hinglish and run ZeroToPlaced with Ribhu. 2 books, 3,500+ copies sold. 172K on @ribhu_susmita.">
+    <img src="art/terminal.svg" width="100%" alt="Susmita Sen, Agentic AI Educator. 172K on @ribhu_susmita. 3,500+ copies of my 2 books sold. I teach AI agents and system design, speak at colleges in Hinglish, and run ZeroToPlaced as CEO and CTO. I'm building Saathi, my own AI agent, and I ship Flutter apps.">
   </picture>
 </p>
 
@@ -13,7 +13,9 @@
   <a href="mailto:sensusmita681@gmail.com"><img src="art/btn-email.svg" height="38" alt="Email me"></a>
 </p>
 
-I build mobile apps with Flutter for a living, mostly for education, finance and booking. These days I'm also learning to build AI agents in Python. The first one is **Saathi**: you tell it what you'll finish today, and it follows up if you don't. I'll share the code here once it's usable.
+I teach AI agents and system design the way I wish someone had taught me: in Hinglish, from the first question, with the hard parts left in. I run **ZeroToPlaced** with Ribhu, and my 2 books have sold 3,500+ copies.
+
+I also ship Flutter apps for education, finance and booking. Right now I'm building **Saathi**, an AI agent that asks what you'll finish today and follows up if you don't. I'll put the code here once it's usable.
 
 ## What I'm up to
 
