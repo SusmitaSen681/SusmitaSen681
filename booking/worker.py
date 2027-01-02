@@ -27,7 +27,11 @@ class Repo:
         self.path, self.branch = Path(path), branch
 
     def git(self, *args):
-        return subprocess.run(["git", *args], cwd=self.path, check=True, capture_output=True, text=True).stdout
+        try:
+            return subprocess.run(["git", *args], cwd=self.path, check=True, capture_output=True, text=True).stdout
+        except subprocess.CalledProcessError as e:
+            e.add_note(e.stderr)  # so the log says why, not only that it failed
+            raise
 
     def refresh(self):
         self.git("fetch", "-q", "origin", self.branch)

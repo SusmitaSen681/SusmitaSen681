@@ -94,10 +94,10 @@ def sold_twice(history):
 def run(requests, workers, crash_rate, repo_class, seed):
     root = Path(tempfile.mkdtemp())
     rnd, count, guard = random.Random(seed), defaultdict(int), threading.Lock()
-    queue, arrived = FakeQueue(requests), threading.Event()
+    queue, arrived, errors = FakeQueue(requests), threading.Event(), []
 
     def sh(*a, cwd=root):
-        subprocess.run(a, cwd=cwd, check=True, capture_output=True)
+        Repo(cwd).git(*a[1:])
 
     def clone(name):
         sh("git", "clone", "-q", "hub.git", name)
@@ -137,6 +137,10 @@ def run(requests, workers, crash_rate, repo_class, seed):
                 drain(repo, queue, render=slow_network, crash=crash, tries=1000)
             except Crash:
                 continue  # a new run starts, as it would on GitHub
+            except subprocess.CalledProcessError as e:
+                with guard:  # a real git error, not one of our planned crashes
+                    errors.append(f"{' '.join(e.cmd)}: {(e.stderr or '').strip()}")
+                return
             if finished and not queue.waiting():
                 return
             time.sleep(0.01)
@@ -152,6 +156,9 @@ def run(requests, workers, crash_rate, repo_class, seed):
     for t in threads:
         t.join()
     seconds = time.time() - started
+    if errors:
+        shutil.rmtree(root, ignore_errors=True)
+        raise RuntimeError("git failed: " + " | ".join(sorted(set(errors))))
 
     final = Repo(clone("end")).load()
     shutil.rmtree(root, ignore_errors=True)
@@ -190,17 +197,26 @@ def main():
     a = p.parse_args()
     requests = make_requests(a.requests, a.seed)
     print(f"{a.requests} requests, {a.workers} workers at once, {a.crash:.0%} chance of a crash at each step\n")
-    rows = [("Safe", run(requests, a.workers, a.crash, Repo, a.seed)),
-            ("Safety off", run(requests, a.workers, a.crash, UnsafeRepo, a.seed))]
-    labels = [("twice", "Seats sold twice"), ("broken", 'Replies that do not match what was saved'), ("lost", "Requests lost"),
-              ("crashes", "Workers killed"), ("conflicts", "Pushes refused and retried")]
-    print(f"{'':44}{rows[0][0]:>10}{rows[1][0]:>14}")
-    for key, label in labels:
-        print(f"{label:44}{rows[0][1][key]:>10}{rows[1][1][key]:>14}")
-    print(f"{'Seconds':44}{rows[0][1]['seconds']:>10.1f}{rows[1][1]['seconds']:>14.1f}")
-    safe = rows[0][1]
+    labels = [("twice", "Seats sold twice"), ("broken", "Replies that do not match what was saved"), ("lost", "Requests lost"),
+              ("crashes", "Workers killed"), ("conflicts", "Pushes refused and retried"), ("seconds", "Seconds")]
+
+    def show(title, result):
+        print(title)
+        for key, label in labels:
+            print(f"  {label:42}{round(result[key]):>6}")
+        print(flush=True)
+
+    safe = run(requests, a.workers, a.crash, Repo, a.seed)
+    show("With the lock", safe)
     ok = not (safe["twice"] or safe["broken"] or safe["lost"] or safe["changed"])
-    print("\nPASS" if ok else "\nFAIL")
+
+    # Only here to show what the lock protects us from. It does not decide pass or fail.
+    try:
+        show("Without the lock", run(requests, a.workers, a.crash, UnsafeRepo, a.seed))
+    except RuntimeError as e:
+        print(f"Without the lock\n  This run could not finish. {e}\n")
+
+    print("PASS" if ok else "FAIL")
     raise SystemExit(0 if ok else 1)
 
 
