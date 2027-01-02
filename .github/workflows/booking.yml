@@ -30,3 +30,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           ISSUE: ${{ github.event.issue.number }}
+          PYTHONDONTWRITEBYTECODE: "1" # keeps __pycache__ out of the commit

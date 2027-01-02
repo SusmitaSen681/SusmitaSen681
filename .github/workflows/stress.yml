@@ -11,7 +11,13 @@ jobs:
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [1, 2, 3, 4] # four different crowds
     steps:
       - uses: actions/checkout@v6
       - run: python3 -m unittest discover booking
-      - run: python3 booking/stress.py
+      - run: python3 booking/stress.py --seed ${{ matrix.seed }}
+      - if: failure()
+        run: git --version; df -h /tmp; df -i /tmp
