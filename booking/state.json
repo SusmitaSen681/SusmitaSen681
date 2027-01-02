@@ -7,9 +7,11 @@
   }
  },
  "done": {
-  "1": "booked"
+  "1": "booked",
+  "2": "taken"
  },
  "waits": [
-  8
+  8,
+  12
  ]
 }
