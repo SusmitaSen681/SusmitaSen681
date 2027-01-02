@@ -1,0 +1,17 @@
+name: Stress test
+on:
+  push:
+    paths: ["booking/*.py", ".github/workflows/stress.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - run: python3 -m unittest discover booking
+      - run: python3 booking/stress.py

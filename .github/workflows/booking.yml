@@ -1,0 +1,32 @@
+name: Booking
+on:
+  issues:
+    types: [opened]
+  schedule:
+    - cron: "17 3 * * *" # once a day, picks up anything that was missed
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+# One worker at a time. GitHub keeps one more waiting and may cancel the rest.
+# That is fine here: every run empties the whole queue, not just its own issue.
+concurrency:
+  group: booking
+  cancel-in-progress: false
+
+jobs:
+  work:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'book') || startsWith(github.event.issue.title, 'cancel')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 booking/github_run.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
