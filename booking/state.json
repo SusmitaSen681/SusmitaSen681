@@ -1,5 +1,15 @@
 {
  "show": 1,
- "seats": {},
- "done": {}
+ "seats": {
+  "A1": {
+   "user": "SusmitaSen681",
+   "issue": 1
+  }
+ },
+ "done": {
+  "1": "booked"
+ },
+ "waits": [
+  8
+ ]
 }
